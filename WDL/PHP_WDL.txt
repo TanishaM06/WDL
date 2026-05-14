@@ -1,0 +1,73 @@
+9) Question:
+Design a PHP script to display "Welcome" message and current date & time.
+Code:
+
+<?php
+echo "Welcome <br>";
+echo "Current Date and Time: " . date("d-m-Y h:i:s A");
+?>
+
+10)Question:
+Write a PHP program to accept form input and display it using the POST method.
+Code:
+
+<html>
+<body>
+
+<form method="POST">
+    Enter Name:
+    <input type="text" name="username">
+
+    <input type="submit" value="Submit">
+</form>
+
+<?php
+if($_POST)
+{
+    echo "Welcome " . $_POST['username'];
+}
+?>
+
+</body>
+</html>
+
+
+
+
+
+
+
+11)Question:
+Implement a PHP program for string manipulation (e.g., reverse, length, substring).
+Code:
+
+<?php
+
+$str = "Hello World";
+
+echo "Original String: " . $str . "<br>";
+
+echo "String Length: " . strlen($str) . "<br>";
+
+echo "Reverse String: " . strrev($str) . "<br>";
+
+echo "Substring: " . substr($str, 0, 5);
+
+?>
+
+12)Question:
+Create a PHP script to store and display values in an array.
+Code:
+
+<?php
+
+$colors = array("Red", "Blue", "Green", "Yellow");
+
+echo "Array Values:<br>";
+
+echo $colors[0] . "<br>";
+echo $colors[1] . "<br>";
+echo $colors[2] . "<br>";
+echo $colors[3];
+
+?>

@@ -1,0 +1,117 @@
+6)Question:
+Write a JavaScript program to validate form inputs (e.g., email, empty fields).
+Code:
+
+<html>
+<body>
+
+<form onsubmit="return validate()">
+
+Name:
+<input type="text" id="name"><br><br>
+
+Email:
+<input type="text" id="email"><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+<script>
+
+function validate()
+{
+    var name = document.getElementById("name").value;
+    var email = document.getElementById("email").value;
+
+    if(name == "")
+    {
+        alert("Name cannot be empty");
+        return false;
+    }
+
+    if(email == "")
+    {
+        alert("Email cannot be empty");
+        return false;
+    }
+
+    if(!email.includes("@"))
+    {
+        alert("Invalid Email");
+        return false;
+    }
+
+    alert("Form Submitted");
+    return true;
+}
+
+</script>
+
+</body>
+</html>
+
+
+7)Question:
+Create a web page that uses JavaScript to display dynamic content using DOM.
+Code:
+
+<html>
+<body>
+
+<h2 id="demo">Hello</h2>
+
+<button onclick="changeText()">Click Here</button>
+
+<script>
+
+function changeText()
+{
+    document.getElementById("demo").innerHTML = "Welcome Arya";
+}
+
+</script>
+
+</body>
+</html>
+
+8)Question:
+Write a JavaScript program for a simple calculator using functions and switch-case.
+Code:
+
+<html>
+<body>
+
+<script>
+
+function calculator(a, b, op)
+{
+    switch(op)
+    {
+        case '+':
+            document.write("Addition = " + (a + b));
+            break;
+
+        case '-':
+            document.write("Subtraction = " + (a - b));
+            break;
+
+        case '*':
+            document.write("Multiplication = " + (a * b));
+            break;
+
+        case '/':
+            document.write("Division = " + (a / b));
+            break;
+
+        default:
+            document.write("Invalid Operator");
+    }
+}
+
+calculator(10, 5, '+');
+
+</script>
+
+</body>
+</html>

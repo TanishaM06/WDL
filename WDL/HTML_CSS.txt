@@ -1,0 +1,160 @@
+1)Question:
+Create a simple HTML page displaying personal details using text formatting tags.
+Code:
+
+<html>
+<body>
+
+<h1>Personal Details</h1>
+
+<b>Name:</b> Arya <br><br>
+
+<i>Class:</i> SE Computer <br><br>
+
+<u>College:</u> NMIET Pune <br><br>
+
+<strong>City:</strong> Pune
+
+</body>
+</html>
+
+
+2)Question:
+Design a web page that includes an image, hyperlink, and a nested table.
+Code:
+
+<html>
+<body>
+
+<h2>Web Page Example</h2>
+
+<img src="https://via.placeholder.com/150" height="150" width="150">
+
+<br><br>
+
+<a href="https://www.google.com">Visit Google</a>
+
+<br><br>
+
+<table border="1">
+
+<tr>
+    <th>Name</th>
+    <th>Details</th>
+</tr>
+
+<tr>
+    <td>Arya</td>
+
+    <td>
+
+        <table border="1">
+
+        <tr>
+            <th>Class</th>
+            <th>City</th>
+        </tr>
+
+        <tr>
+            <td>SE</td>
+            <td>Pune</td>
+        </tr>
+
+        </table>
+
+    </td>
+
+</tr>
+
+</table>
+
+</body>
+</html>
+0
+3)Question:
+Create a form with fields: name, email, gender, date of birth, and submit button.
+Code:
+
+<html>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+
+Name:
+<input type="text" name="name"><br><br>
+
+Email:
+<input type="email" name="email"><br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br><br>
+
+Date of Birth:
+<input type="date" name="dob"><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
+0
+4)Question:
+Apply internal, external, and inline CSS to style a web page with headings and tables.
+Code:
+
+<html>
+
+<head>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+h1
+{
+    color: blue;
+    text-align: center;
+}
+
+table
+{
+    border-collapse: collapse;
+    width: 50%;
+}
+
+th
+{
+    background-color: lightgray;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Student Table</h1>
+
+<table border="1" style="color:red;">
+
+<tr>
+    <th>Name</th>
+    <th>Class</th>
+</tr>
+
+<tr>
+    <td>Arya</td>
+    <td>SE</td>
+</tr>
+
+</table>
+
+</body>
+
+</html>
